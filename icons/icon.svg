@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1f2e"/>
+      <stop offset="55%" stop-color="#143d46"/>
+      <stop offset="100%" stop-color="#1f6357"/>
+    </linearGradient>
+    <linearGradient id="mtn1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7fe3b3"/>
+      <stop offset="100%" stop-color="#1e7b64"/>
+    </linearGradient>
+    <linearGradient id="mtn2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4bc29f"/>
+      <stop offset="100%" stop-color="#114b46"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe28a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <circle cx="372" cy="142" r="54" fill="url(#sun)" opacity="0.92"/>
+  <path d="M56 368 L196 150 L328 368 Z" fill="url(#mtn2)"/>
+  <path d="M168 368 L294 128 L452 368 Z" fill="url(#mtn1)"/>
+  <path d="M294 128 L330 186 L296 176 L274 196 L260 182 Z" fill="#f0fdf4" opacity="0.9"/>
+  <path d="M40 388 Q148 358 256 388 T472 388 L472 444 Q364 468 256 444 T40 444 Z" fill="#38bdf8" opacity="0.82"/>
+  <path d="M64 426 Q160 404 256 426 T448 426" fill="none" stroke="#bae6fd" stroke-width="10" stroke-linecap="round"/>
+</svg>

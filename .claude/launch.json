@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "parks3d", "runtimeExecutable": "python", "runtimeArgs": ["tools/serve.py", "5250"], "port": 5250 }
+  ]
+}
